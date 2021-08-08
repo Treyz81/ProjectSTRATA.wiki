@@ -9,9 +9,13 @@
 >    #STRATA
 
 >    #STRATA features:
+
 >    5% fee that is automatically added to the liquidity pool to be locked forever when selling
+
 >    5% fee that is automatically distributed to all holders
+
 >    Black hole created so #STRATA token will deflate itself in supply with every transaction
+
 >    50% supply is burned at start...
 
 >  */
