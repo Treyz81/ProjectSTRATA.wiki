@@ -1,0 +1,1 @@
+[https://forum.openzeppelin.com/t/how-to-fix-pancakeswaps-router-address-in-safemoon/8113](https://forum.openzeppelin.com/t/how-to-fix-pancakeswaps-router-address-in-safemoon/8113)
