@@ -1,4 +1,7 @@
-Notice for trading STRATA
+![](https://raw.githubusercontent.com/Treyz81/ProjectSTRATA/main/PancakeSwap%20Safemoon%20Notice.jpg)
+
+**Notice for trading STRATA**
+
 To trade STRATA, you must:
 * Click on the settings icon
 * Set your slippage tolerance to 12%+
